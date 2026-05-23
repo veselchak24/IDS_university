@@ -1,0 +1,8 @@
+# Маршрутизация реакций на предупреждения
+# Блокировка: флаг --block (Windows Firewall, inbound block IP источника для TCP-алертов)
+high:
+  - console
+  - file
+critical:
+  - console
+  - file

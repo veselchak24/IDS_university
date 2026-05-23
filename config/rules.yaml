@@ -1,0 +1,5 @@
+# Правила rule engine (v1): запросы на подключение к одному dst за 1 с
+- id: syn_burst
+  max_count: 40
+  severity: high
+  message: "Всплеск запросов на подключение к {dst}"

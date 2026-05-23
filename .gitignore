@@ -1,0 +1,71 @@
+# --- Сборка CMake / MSVC ---
+build/
+cmake-build-*/
+out/
+install/
+vcpkg_installed/
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+[Dd]ebug/
+[Rr]elease/
+[Rr]elWithDebInfo/
+[Mm]inSizeRel/
+x64/
+x86/
+[Ww]in32/
+
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.lastbuildstate
+*.recipe
+*.Build.CppClean.log
+
+# --- Локальные SDK (ставятся вручную, см. README) ---
+include/npcap/
+include/sdl2/
+
+# --- Visual Studio ---
+.vs/
+*.sln.docstates
+*.suo
+*.user
+*.userosscache
+*.vcxproj.user
+*.filters.user
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# --- Другие IDE / редакторы ---
+.idea/
+.vscode/
+*.code-workspace
+.cursor/
+
+# --- Захват, журналы, ОС ---
+*.pcap
+*.pcapng
+alerts.log
+*.log
+
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Временные / резервные ---
+*~
+*.swp
+*.tmp
+*.bak
